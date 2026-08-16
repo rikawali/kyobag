@@ -1,0 +1,20 @@
+[
+  {
+    "order_id": "KYO-443FC0BE",
+    "date": "2026-08-16 02:42:59",
+    "first_name": "berrahou",
+    "last_name": "moh",
+    "phone": "0664998465",
+    "wilaya": "أدرار",
+    "city": "أولف",
+    "bag_id": 2,
+    "bag_name": "حقيبة Kyo — موديل 2",
+    "bag_price": 3500,
+    "color": "أصفر 1",
+    "quantity": 1,
+    "delivery_type": "office",
+    "delivery_price": 600,
+    "total": 4100,
+    "notes": ""
+  }
+]
